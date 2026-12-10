@@ -1,0 +1,30 @@
+{
+  "name": "email-deliverability-mcp",
+  "version": "1.0.0",
+  "description": "100% offline, zero-dependency MCP server for email deliverability: SPF (RFC 7208), DMARC, DKIM key-size, RFC 5322 headers & Google/Yahoo bulk-sender spam compliance.",
+  "type": "module",
+  "main": "server.mjs",
+  "bin": {
+    "email-deliverability-mcp": "./server.mjs"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test_mcp.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "email-deliverability",
+    "spf",
+    "dmarc",
+    "dkim",
+    "rfc5322",
+    "spam-check",
+    "offline"
+  ],
+  "author": "OnTechnologyCo",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
